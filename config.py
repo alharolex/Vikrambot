@@ -6,7 +6,7 @@ import os
 API_ID: int     = int(os.getenv("API_ID", 0))
 API_HASH: str   = os.getenv("API_HASH", "")
 BOT_TOKEN: str  = os.getenv("BOT_TOKEN", "")
-ADMIN_ID: int   = int(os.getenv("ADMIN_ID", 8932473175))
+ADMIN_ID: int   = int(os.getenv("ADMIN_ID", 8369781808))
 
 # ─── Log Channels (payment / purchase logs) ──────────────────────────────────
 # Har payment (deposit) aur purchase ke liye DO log channel:
@@ -15,8 +15,8 @@ ADMIN_ID: int   = int(os.getenv("ADMIN_ID", 8932473175))
 #   MASKED -> public/proof channel: Num aur ID beech se hide (827*****828),
 #             Time / Date / Country visible. Sirf successful deposit/purchase yahan aata hai.
 # Bot dono channels me admin hona chahiye. MASKED = 0 rakho to masked log band rahega.
-PAYMENT_LOG_FULL_ID: int   = int(os.getenv("PAYMENT_LOG_FULL_ID", -1004347034537))
-PAYMENT_LOG_MASKED_ID: int = int(os.getenv("PAYMENT_LOG_MASKED_ID", 0))   # <- yahan masked channel ki ID daalo
+PAYMENT_LOG_FULL_ID: int   = int(os.getenv("PAYMENT_LOG_FULL_ID", -1003877848867))
+PAYMENT_LOG_MASKED_ID: int = int(os.getenv("PAYMENT_LOG_MASKED_ID", -1003986470399))   # <- yahan masked channel ki ID daalo
 
 # Backward-compat aliases (bot.py / demo.py inhe use karte hain)
 LOG_CHANNEL_ID: int          = PAYMENT_LOG_FULL_ID
@@ -24,10 +24,10 @@ PAYMENT_LOG_CHANNEL_ID: int  = PAYMENT_LOG_FULL_ID
 PURCHASE_LOG_CHANNEL_ID: int = PAYMENT_LOG_FULL_ID
 
 # ─── Force-Join Channels (sirf 2) ────────────────────────────────────────────
-CHECK_CHANNELS: list = [-1004358966267, -1004314321535]   # channel IDs (bot admin ho)
+CHECK_CHANNELS: list = [-1003536717784]   # channel IDs (bot admin ho)
 JOIN_URLS: list = [                                       # inhi ke invite links, same order me
-    "https://t.me/VERIFIED_ST0RE",
-    "https://t.me/VERIFIED_SUPPORT_GROUP",
+    "https://t.me/Proof_sold_ids",
+    "",
 ]
 
 # ─── Payment Gateways ────────────────────────────────────────────────────────
@@ -56,7 +56,7 @@ EMAIL_FOLDER: str = "INBOX"
 # ─── Database (MongoDB) ──────────────────────────────────────────────────────
 # Example: mongodb+srv://user:pass@cluster0.xxxxx.mongodb.net/?retryWrites=true&w=majority
 MONGO_URI: str     = os.getenv("MONGO_URI", "")
-MONGO_DB_NAME: str = os.getenv("MONGO_DB_NAME", "otpbot")
+MONGO_DB_NAME: str = os.getenv("MONGO_DB_NAME", "vikrambot")
 
 # ─── Links & Bot Settings ────────────────────────────────────────────────────
 TERMS_URL: str           = "https://tgtele.onrender.com/"
