@@ -23,11 +23,11 @@ LOG_CHANNEL_ID: int          = PAYMENT_LOG_FULL_ID
 PAYMENT_LOG_CHANNEL_ID: int  = PAYMENT_LOG_FULL_ID
 PURCHASE_LOG_CHANNEL_ID: int = PAYMENT_LOG_FULL_ID
 
-# ─── Force-Join Channels (sirf 1) ────────────────────────────────────────────
-CHECK_CHANNELS: list = [-1003536717784]   # Channel ID (bot admin ho)
-
-JOIN_URLS: list = [
+# ─── Force-Join Channels (sirf 2) ────────────────────────────────────────────
+CHECK_CHANNELS: list = [-1003536717784, -1003986470399]   # channel IDs (bot admin ho)
+JOIN_URLS: list = [                                       # inhi ke invite links, same order me
     "https://t.me/Proof_sold_ids",
+    "https://t.me/+SV_SxFag-FQ1OTQ1",
 ]
 
 # ─── Payment Gateways ────────────────────────────────────────────────────────
