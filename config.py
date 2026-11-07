@@ -56,7 +56,7 @@ EMAIL_FOLDER: str = "INBOX"
 # ─── Database (MongoDB) ──────────────────────────────────────────────────────
 # Example: mongodb+srv://user:pass@cluster0.xxxxx.mongodb.net/?retryWrites=true&w=majority
 MONGO_URI: str     = os.getenv("MONGO_URI", "mongodb+srv://uffmahi2000_db_user:d04RtPD5vflndhoP@uffmahibot.aiher7h.mongodb.net/?appName=UffMahibot")
-MONGO_DB_NAME: str = os.getenv("MONGO_DB_NAME", "vikrambot")
+MONGO_DB_NAME: str = os.getenv("MONGO_DB_NAME", "Vikrambot")
 
 # ─── Links & Bot Settings ────────────────────────────────────────────────────
 TERMS_URL: str           = "https://tgtele.onrender.com/"
