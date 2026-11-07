@@ -1,4 +1,4 @@
-Telethon
+Telethon==1.36.0
 PySocks
 aiohttp
 cryptg
