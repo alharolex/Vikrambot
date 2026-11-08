@@ -5,7 +5,7 @@ import os
 # ─── Telegram API ───────────────────────────────────────────────────────────
 API_ID: int     = int(os.getenv("API_ID", 31734062))
 API_HASH: str   = os.getenv("API_HASH", "4c993b0f33022a50a8c188c623896906")
-BOT_TOKEN: str  = os.getenv("BOT_TOKEN", "8539941063:AAGIbM9csHGZCgZk9Eg3Axhyvsmta-TPrsw")
+BOT_TOKEN: str  = os.getenv("BOT_TOKEN", "8539941063:AAH_Fi8ot4NgCmm9IHokPUnhY0uqz1Xa4Bs")
 ADMIN_ID: int   = int(os.getenv("ADMIN_ID", 8369781808))
 
 # ─── Log Channels (payment / purchase logs) ──────────────────────────────────
